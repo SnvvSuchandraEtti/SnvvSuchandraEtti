@@ -1,146 +1,26 @@
-<!-- HEADER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Suchandra%20Etti&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%7C%20App%20Developer%20%7C%20Builder&descAlignY=60&descSize=18&animation=fadeIn" />
+# Suchandra Etti
 
-<!-- PROFILE VIEWS + BADGES -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SnvvSuchandraEtti&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="profile views" />
-  &nbsp;
-  <a href="https://github.com/SnvvSuchandraEtti?tab=followers">
-    <img src="https://img.shields.io/github/followers/SnvvSuchandraEtti?style=for-the-badge&color=0ea5e9&label=FOLLOWERS&logo=github" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%2B%20Mobile-f59e0b?style=for-the-badge" />
-</p>
+![Suchandra Etti — web and mobile developer, illustrated with a browser and mobile app](./public/profile-banner.svg)
 
-<!-- ANIMATED TYPING -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=680&lines=Hey+there!+I'm+Suchandra+%F0%9F%91%8B;CSE+Graduate+%40+Aditya+University+%F0%9F%8E%93;Flutter+%7C+React+%7C+Node.js+%7C+MongoDB+%F0%9F%9B%A0%EF%B8%8F;500%2B+Coding+Problems+Solved+%7C+Top+5%25+Globally+%F0%9F%8F%86;Built+Apps+Serving+18%2C000%2B+Users+%F0%9F%9A%80;Handled+10%2C000%2B+Concurrent+Users+on+HOOT+2.0+%E2%9A%A1;SIH+Participant+%7C+Multi-College+Hackathon+Representative+%F0%9F%92%AA;AWS+Certified+%7C+Postman+Expert+%7C+NPTEL+Certified+%F0%9F%93%9C;7%2B+Programming+Languages+%7C+5+Client+Projects+%F0%9F%92%BC;LEO+Coordinator+%E2%86%92+Reached+2%2C500%2B+Students+%F0%9F%A4%9D;Figma+%7C+Blender+%7C+DaVinci+Resolve+%7C+GIMP+%F0%9F%8E%A8;Telugu+%7C+English+%7C+Hindi+%F0%9F%8C%8F;Always+Learning%2C+Always+Building+%E2%9A%A1" alt="Typing SVG" />
-</p>
+**Web & mobile developer · React, Next.js & Flutter**
 
----
+I build web and mobile apps around things I actually use: a Marvel watch guide, a rental marketplace, and apps for college communities. I’m a Computer Science graduate from Aditya University.
 
-## 🧠 About Me
+[**Portfolio**](https://suchandra.pages.dev/) · [LinkedIn](https://linkedin.com/in/suchandra-etti) · [X](https://twitter.com/snvvs369)
 
-```yaml
-name        : Suchandra Etti
-location    : Mandapeta, India 🇮🇳
-education   : B.Tech CSE — Aditya University 
-tech_stack  : [React.js, Flutter, Node.js, Express.js, MongoDB, Firebase]
-ai_features : [Cosine Similarity Recommendations, Regression Analytics]
-interests   : [App Dev, UI/UX, Fashion, Telugu Culture]
-fun_fact    : "nenu Ai kaadhu!"
-open_to     : [Collaborations, E-Commerce Projects, Cloud + IoT]
-```
+## Selected projects
 
----
+| Project | What it does |
+| --- | --- |
+| **[Avengers: Doomsday Ready](https://avengers-doomsday-ready.vercel.app/)** · [Code](https://github.com/SnvvSuchandraEtti/incursion-atlas) | An independent Marvel fan guide with regional release info, watch paths, and a build-your-own-team feature. Built with **Next.js and React**. |
+| **[ORMA](https://github.com/SnvvSuchandraEtti/ORMA)** | A peer-to-peer rental marketplace project. Built with **Next.js, TypeScript, and Supabase**. |
+| **[Leez](https://github.com/SnvvSuchandraEtti/leez)** | A team project for listing and discovering items to rent, with a mobile app and booking API. Built with **Flutter, Express, and MongoDB**. |
+| **[ACLUB](https://github.com/SnvvSuchandraEtti/ACLUB)** | A student project for discovering campus clubs and events. Built with **Flutter and Node.js**. |
 
-## 🌐 Connect With Me
+## What I build with
 
-<p align="center">
-  <a href="mailto:snvvs369@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/suchandra-etti">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/snvvs369">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/suchandra369">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.youtube.com/@snvvs369/videos">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@snvvs369">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://dev.to/suchandra">
-    <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
-  </a>
-  <a href="https://linktr.ee/snvvs369">
-    <img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" />
-  </a>
-</p>
+- **Web:** React, Next.js, TypeScript, Vite, Tailwind CSS
+- **Mobile:** Flutter and Dart
+- **Backend & data:** Node.js, Express, Supabase, MongoDB
 
-<p align="center">
-  <a href="https://leetcode.com/u/snvvsuchandraetti/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/22a91a0570">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
-  </a>
-  <a href="https://www.codechef.com/users/suchandra369">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/user/user_snvvsuchandra369/">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-  </a>
-  <a href="https://stackoverflow.com/users/22353817/suchandra">
-    <img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" />
-  </a>
-  <a href="https://codepen.io/snvvsuchandraetti">
-    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 📱 Mobile & Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,angular,ts,js,html,css,tailwind&theme=dark&perline=10" />
-</p>
-
-### ⚙️ Backend & Database
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase&theme=dark&perline=10" />
-</p>
-
-### 🧰 Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,figma,postman,linux,python,java,cpp,c,androidstudio&theme=dark&perline=10" />
-</p>
-
----
-
-
-
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/SnvvSuchandraEtti/ShopNest">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=SnvvSuchandraEtti&repo=ShopNest&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=0ea5e9&text_color=c9d1d9" />
-  </a>
-  <a href="https://github.com/SnvvSuchandraEtti/ACLUB">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=SnvvSuchandraEtti&repo=ACLUB&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=0ea5e9&text_color=c9d1d9" />
-  </a>
-</p>
-
-| 🏗️ Project | 📝 Description | 🛠️ Stack | 🔗 Link |
-|------------|---------------|----------|---------|
-| **Leez** | AI-powered digital rental marketplace for Tier-2/3 cities | React, Flutter, Node.js, MongoDB, Firebase | 🚧 In Progress |
-| **ShopNest** | Full-featured e-commerce application | Java, Android | [GitHub](https://github.com/SnvvSuchandraEtti/ShopNest) |
-| **ACLUB** | College clubs management platform | Flutter, Firebase | [GitHub](https://github.com/SnvvSuchandraEtti/ACLUB) |
-| **Hoot App** | Student college application on Play Store | Flutter, Firebase | [Play Store](https://play.google.com/store/apps/details?id=com.technicalhub.hoot) |
-
----
-
-
-
-## Here is a Quote 4 🫵
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
----
-
-<!-- FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=Thanks%20for%20visiting!%20%F0%9F%91%8B&fontSize=20&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
-
-<p align="center">
-  <i>⭐ If you like my work, consider starring some repos it fuels the builder in me! 🚀</i>
-</p>
+[Browse more repositories](https://github.com/SnvvSuchandraEtti?tab=repositories) · [More links](https://linktr.ee/snvvs369)
