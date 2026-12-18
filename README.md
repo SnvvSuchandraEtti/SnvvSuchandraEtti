@@ -1,6 +1,6 @@
 # Suchandra Etti
 
-![Suchandra Etti — web and mobile developer, illustrated with a browser and mobile app](./public/profile-banner.svg)
+![](./public/profile-banner.svg)
 
 **Web & mobile developer · React, Next.js & Flutter**
 
