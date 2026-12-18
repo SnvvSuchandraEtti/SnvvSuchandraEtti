@@ -1,5 +1,7 @@
 # Suchandra Etti
 
+![Suchandra Etti — web and mobile developer, illustrated with a browser and mobile app](./public/profile-banner.svg)
+
 **Web & mobile developer · React, Next.js & Flutter**
 
 I build web and mobile apps around things I actually use: a Marvel watch guide, a rental marketplace, and apps for college communities. I’m a Computer Science graduate from Aditya University.
