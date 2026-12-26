@@ -1,6 +1,5 @@
 # Suchandra Etti
 
-![](./public/profile-banner.svg)
 
 **Web & mobile developer · React, Next.js & Flutter**
 
