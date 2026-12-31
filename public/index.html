@@ -3,48 +3,53 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Suchandra Etti — Full-stack web and Flutter engineer. Portfolio, featured projects, tech stack, and verified contact links." />
+  <meta name="description" content="Suchandra Etti — Full-stack web and Flutter engineer. Visual showcase of public projects, tech stack, and verified contact links." />
   <title>Suchandra Etti — Full-Stack Web &amp; Flutter Engineer</title>
   <style>
     :root {
-      --bg: #091015;
-      --surface: #0e181e;
-      --border: #1e2d36;
-      --ink: #eef4f7;
-      --muted: #9cb0be;
+      --bg: #071014;
+      --surface: #0d181e;
+      --border: #1d3038;
+      --ink: #eef5f8;
+      --muted: #98aebc;
       --emerald: #10b981;
       --amber: #f59e0b;
       --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
     * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
     a { color: #6ee7b7; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 4px; }
-    main { max-width: 1040px; margin: 0 auto; padding: 28px 20px 60px; }
+    a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 6px; }
+    main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
     .banner { width: 100%; height: auto; border-radius: 16px; display: block; border: 1px solid var(--border); }
     .cta-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 20px 0 32px; }
-    .pill { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font-size: 0.85rem; font-weight: 600; color: var(--ink); }
-    .pill.primary { background: var(--emerald); color: #05130e; border-color: var(--emerald); }
-    h2 { font-size: 1.35rem; margin: 34px 0 12px; letter-spacing: -0.02em; }
-    .intro { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; color: var(--muted); }
+    .pill { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font-size: 0.85rem; font-weight: 600; color: var(--ink); }
+    .pill.primary { background: var(--emerald); color: #05140e; border-color: var(--emerald); }
+    h2 { font-size: 1.35rem; margin: 36px 0 14px; letter-spacing: -0.02em; }
+    .intro { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 24px; color: var(--muted); }
     .intro strong { color: var(--ink); }
+    .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; color: var(--ink); transition: border-color 160ms ease, transform 160ms ease; }
+    .card:hover { border-color: var(--emerald); transform: translateY(-2px); text-decoration: none; }
+    .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #0a1419; }
+    .card-body { padding: 12px 14px 14px; }
+    .card-title { font-weight: 700; font-size: 0.95rem; margin: 0 0 3px; }
+    .card-sub { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); margin: 0; }
     .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
-    table { width: 100%; border-collapse: collapse; min-width: 680px; }
-    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.88rem; vertical-align: top; }
-    th { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: rgba(255,255,255,0.02); }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.87rem; vertical-align: top; }
+    th { font-family: var(--mono); font-size: 0.71rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: rgba(255,255,255,0.02); }
     tr:last-child td { border-bottom: 0; }
-    .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-    .stack-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
-    .stack-card h3 { margin: 0 0 6px; font-size: 0.82rem; font-family: var(--mono); color: var(--emerald); text-transform: uppercase; }
-    .stack-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
-    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; text-align: center; }
+    .footer-banner { width: 100%; height: auto; border-radius: 16px; display: block; margin-top: 40px; border: 1px solid var(--border); }
+    @media (max-width: 900px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .gallery { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <main>
-    <img class="banner" src="./profile-banner.svg" alt="Suchandra Etti — Full-Stack Web & Flutter Engineer" />
+    <img class="banner" src="./profile-banner.svg" alt="Suchandra Etti — Full-Stack Web &amp; Flutter Engineer" />
 
     <nav class="cta-row" aria-label="Primary links">
       <a class="pill primary" href="https://suchandra.pages.dev/">Portfolio</a>
@@ -62,39 +67,66 @@
       </p>
     </section>
 
-    <h2>Featured Projects</h2>
+    <h2>Visual Showcase</h2>
+    <section class="gallery" aria-label="Featured project screenshots">
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/godavari-village-ride">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/godavari-village-ride/chiru/godavari-ui-polish/screenshots/godavari-1440.png" alt="GODAVARI — The Village Ride" loading="lazy" />
+        <div class="card-body"><p class="card-title">GODAVARI — The Village Ride</p><p class="card-sub">WebGL2 · Web Audio · Zero Deps</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/incursion-atlas">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/incursion-atlas/main/assets/assemble-hero.webp" alt="Avengers: Doomsday Ready" loading="lazy" />
+        <div class="card-body"><p class="card-title">Avengers: Doomsday Ready</p><p class="card-sub">Next.js · Static Export · 21/21 Tests</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/CRIC">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/CRIC/main/screenshots/match-center-1440.png" alt="Cricket Oracle AI" loading="lazy" />
+        <div class="card-body"><p class="card-title">Cricket Oracle AI</p><p class="card-sub">Next.js 16 · Recharts Telemetry</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/Image_Background_Remover">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/Image_Background_Remover/main/screenshots/after-split-1440.png" alt="Cutout Studio" loading="lazy" />
+        <div class="card-body"><p class="card-title">Cutout Studio</p><p class="card-sub">React · Canvas Background Remover</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/ShopNest">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/ShopNest/main/screenshots/after-home-1440.png" alt="ShopNest" loading="lazy" />
+        <div class="card-body"><p class="card-title">ShopNest</p><p class="card-sub">Flutter Buy &amp; Sell + Seller Studio</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/STrack">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/STrack/main/screenshots/after-dashboard-1440.png" alt="STrack" loading="lazy" />
+        <div class="card-body"><p class="card-title">STrack</p><p class="card-sub">Flutter Attendance &amp; Staff Suite</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/VeggieMart">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/VeggieMart/main/screenshots/after-market-1440.png" alt="VeggieMart" loading="lazy" />
+        <div class="card-body"><p class="card-title">VeggieMart</p><p class="card-sub">Flutter Produce &amp; Mandi Board</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/22A91A0570">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/22A91A0570/main/screenshots/shorten-1440.png" alt="SnapURL" loading="lazy" />
+        <div class="card-body"><p class="card-title">SnapURL</p><p class="card-sub">Zero-CDN Studio + Flask SQLite</p></div>
+      </a>
+      <a class="card" href="https://github.com/SnvvSuchandraEtti/Java_Files">
+        <img src="https://raw.githubusercontent.com/SnvvSuchandraEtti/Java_Files/main/screenshots/java-guide-1440.png" alt="Java Practice Field Guide" loading="lazy" />
+        <div class="card-body"><p class="card-title">Java Practice Field Guide</p><p class="card-sub">34 OOP, Swing &amp; JDBC Programs</p></div>
+      </a>
+    </section>
+
+    <h2>Full Public Directory</h2>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Project</th><th>What It Does</th><th>Stack</th><th>Links</th></tr>
+          <tr><th>Project</th><th>What It Is &amp; Has</th><th>Stack</th><th>Link</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Avengers: Doomsday Ready</strong></td><td>Independent Marvel fan watch guide with 36 title pages and two MIT-licensed arcade games</td><td>Next.js, React</td><td><a href="https://avengers-doomsday-ready.vercel.app/">Live</a> · <a href="https://github.com/SnvvSuchandraEtti/incursion-atlas">Code</a></td></tr>
-          <tr><td><strong>ORMA</strong></td><td>Peer-to-peer rental marketplace (20 App Router routes, Leaflet maps, Supabase RLS &amp; Realtime)</td><td>Next.js 16, Supabase</td><td><a href="https://github.com/SnvvSuchandraEtti/ORMA">GitHub</a></td></tr>
-          <tr><td><strong>Leez</strong></td><td>Team rental marketplace with Flutter app and Express/MongoDB API (8 routers, 10 models)</td><td>Flutter, Express, MongoDB</td><td><a href="https://github.com/SnvvSuchandraEtti/leez">GitHub</a></td></tr>
-          <tr><td><strong>ShopNest</strong></td><td>Buy-and-sell e-commerce app with shopper catalog, cart, and Seller Studio</td><td>Flutter, Dart</td><td><a href="https://github.com/SnvvSuchandraEtti/ShopNest">GitHub</a></td></tr>
-          <tr><td><strong>STrack</strong></td><td>Dual-portal academic tracker with 75% calculator, 12 NPTEL IoT PDFs &amp; staff roll-call</td><td>Flutter, Dart</td><td><a href="https://github.com/SnvvSuchandraEtti/STrack">GitHub</a></td></tr>
-          <tr><td><strong>VeggieMart</strong></td><td>Farm-to-home fresh produce marketplace, bundles &amp; mandi board</td><td>Flutter, Dart</td><td><a href="https://github.com/SnvvSuchandraEtti/VeggieMart">GitHub</a></td></tr>
-          <tr><td><strong>ACLUB</strong></td><td>Campus club discovery and event management platform</td><td>Flutter, Express, MongoDB</td><td><a href="https://github.com/SnvvSuchandraEtti/ACLUB">GitHub</a></td></tr>
-          <tr><td><strong>Cutout Studio</strong></td><td>Browser-based image background removal and editing studio</td><td>React, TypeScript, Vite</td><td><a href="https://github.com/SnvvSuchandraEtti/Image_Background_Remover">GitHub</a></td></tr>
-          <tr><td><strong>Cricket Oracle AI</strong></td><td>Match telemetry dashboard, toss engine, win-prob simulator &amp; 12-venue explorer (demo data)</td><td>Next.js 16, Recharts</td><td><a href="https://github.com/SnvvSuchandraEtti/CRIC">GitHub</a></td></tr>
-          <tr><td><strong>Godavari — The Village Ride</strong></td><td>Self-contained WebGL2 &amp; Web Audio cycling experience</td><td>JavaScript, WebGL2</td><td><a href="https://github.com/SnvvSuchandraEtti/godavari-village-ride">GitHub</a></td></tr>
-          <tr><td><strong>SnapURL</strong></td><td>Zero-CDN URL shortener studio paired with a Flask + SQLite microservice</td><td>HTML/JS, Flask, SQLite</td><td><a href="https://github.com/SnvvSuchandraEtti/22A91A0570">GitHub</a></td></tr>
+          <tr><td><strong>ORMA</strong></td><td>P2P rental marketplace: 20 App Router routes, Leaflet maps, Supabase RLS &amp; Realtime</td><td>Next.js 16, Supabase</td><td><a href="https://github.com/SnvvSuchandraEtti/ORMA">GitHub</a></td></tr>
+          <tr><td><strong>Leez</strong></td><td>Team rental marketplace: Flutter client, 8 Express routers, 10 Mongoose models, OTP auth</td><td>Flutter, Express, MongoDB</td><td><a href="https://github.com/SnvvSuchandraEtti/leez">GitHub</a></td></tr>
+          <tr><td><strong>ACLUB</strong></td><td>Campus clubs platform for GDG, LEO, NSS, RED, ROT &amp; SAC</td><td>Flutter, Express, MongoDB</td><td><a href="https://github.com/SnvvSuchandraEtti/ACLUB">GitHub</a></td></tr>
+          <tr><td><strong>Campus Directory Demo</strong></td><td>Privacy-safe multi-campus filter directory with offline SVG avatars</td><td>React, Vite, TS</td><td><a href="https://github.com/SnvvSuchandraEtti/aus-students">GitHub</a></td></tr>
+          <tr><td><strong>Web Dev Study Notebook</strong></td><td>HTML, CSS (1–12), JS (1–18) &amp; 52 labs interactive hub</td><td>HTML, CSS, JS</td><td><a href="https://github.com/SnvvSuchandraEtti/Dummy.html_files">GitHub</a></td></tr>
+          <tr><td><strong>Algo Ledger</strong></td><td>Searchable browser for 93 LeetCode problems &amp; 101 solutions</td><td>DSA, Multi-lang</td><td><a href="https://github.com/SnvvSuchandraEtti/Dummy.TestLeetCode">GitHub</a></td></tr>
+          <tr><td><strong>GFG Study Vault</strong></td><td>Cross-platform explorer for 36 GeeksforGeeks DSA solutions</td><td>C++, Python, Java</td><td><a href="https://github.com/SnvvSuchandraEtti/Dummy.TestGFG">GitHub</a></td></tr>
+          <tr><td><strong>R Exercises Field Guide</strong></td><td>18 annotated R scripts with SVG chart previews</td><td>R, HTML/CSS/JS</td><td><a href="https://github.com/SnvvSuchandraEtti/Dummy.R_Programming">GitHub</a></td></tr>
         </tbody>
       </table>
     </div>
 
-    <h2>Tech Stack</h2>
-    <div class="stack-grid">
-      <div class="stack-card"><h3>Frontend</h3><p>React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS, HTML5, CSS3</p></div>
-      <div class="stack-card"><h3>Mobile</h3><p>Flutter, Dart, Material 3, Provider, shared_preferences</p></div>
-      <div class="stack-card"><h3>Backend &amp; Data</h3><p>Node.js, Express, Flask, Supabase (PostgreSQL/RLS), MongoDB, Firebase, SQLite, MySQL</p></div>
-      <div class="stack-card"><h3>Coding Profiles</h3><p><a href="https://leetcode.com/u/snvvsuchandraetti/">LeetCode</a> · <a href="https://www.hackerrank.com/profile/22a91a0570">HackerRank</a> · <a href="https://www.codechef.com/users/suchandra369">CodeChef</a> · <a href="https://www.geeksforgeeks.org/user/user_snvvsuchandra369/">GFG</a> · <a href="https://stackoverflow.com/users/22353817/suchandra">Stack Overflow</a></p></div>
-    </div>
-
-    <footer>
-      <p>Browse all public repositories on <a href="https://github.com/SnvvSuchandraEtti?tab=repositories">github.com/SnvvSuchandraEtti</a>.</p>
-    </footer>
+    <img class="footer-banner" src="./profile-footer.svg" alt="Thanks for visiting — Let us build something useful" />
   </main>
 </body>
 </html>

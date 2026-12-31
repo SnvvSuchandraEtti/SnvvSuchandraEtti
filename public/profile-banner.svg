@@ -1,56 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Suchandra Etti — Web &amp; Mobile Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Suchandra Etti — Full-Stack Web &amp; Flutter Engineer · Practical Product Builder">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#091015"/>
-      <stop offset="58%" stop-color="#0d171c"/>
-      <stop offset="100%" stop-color="#111d1a"/>
+      <stop offset="0%" stop-color="#071014"/>
+      <stop offset="60%" stop-color="#0b181c"/>
+      <stop offset="100%" stop-color="#10201b"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0.82" cy="0.22" r="0.52">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20"/>
+    <radialGradient id="glowA" cx="0.80" cy="0.25" r="0.50">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.16" cy="0.88" r="0.46">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12"/>
+    <radialGradient id="glowB" cx="0.14" cy="0.90" r="0.44">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
   </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glowA)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glowB)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" fill="none" stroke="#1d3230" stroke-width="1.5"/>
 
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#glow1)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#glow2)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="60" y="48" width="340" height="28" rx="14" fill="#10b981" fill-opacity="0.13" stroke="#10b981" stroke-opacity="0.4"/>
+  <circle cx="78" cy="62" r="4" fill="#10b981"/>
+  <text x="92" y="66.5" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="#6ee7b7">MANDAPETA, INDIA · ADITYA UNIVERSITY</text>
 
-  <!-- Geometric mark on right -->
-  <g transform="translate(925, 48)" opacity="0.9">
-    <rect x="0" y="0" width="210" height="204" rx="16" fill="#0c1519" stroke="#10b981" stroke-opacity="0.28" stroke-width="1.2"/>
-    <circle cx="24" cy="24" r="4.5" fill="#f59e0b" opacity="0.85"/>
-    <circle cx="40" cy="24" r="4.5" fill="#10b981" opacity="0.85"/>
-    <circle cx="56" cy="24" r="4.5" fill="#475569" opacity="0.85"/>
-    <line x1="0" y1="44" x2="210" y2="44" stroke="#1e293b" stroke-width="1"/>
-    <text x="20" y="76" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#6ee7b7">focus</text>
-    <text x="20" y="96" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#e2e8f0">Web + Mobile Apps</text>
-    <text x="20" y="128" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#fcd34d">stack</text>
-    <text x="20" y="148" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">Next.js · React · TS</text>
-    <text x="20" y="168" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">Flutter · Node · SQL</text>
-  </g>
+  <text x="60" y="138" font-family="Segoe UI,system-ui,-apple-system,Roboto,sans-serif" font-size="58" font-weight="800" letter-spacing="-1.2" fill="#f8fafc">Suchandra Etti</text>
+  <text x="60" y="178" font-family="Segoe UI,system-ui,-apple-system,Roboto,sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">Full-Stack Web &amp; Flutter Engineer · Practical Product Builder</text>
 
-  <!-- Eyebrow pill -->
-  <rect x="64" y="64" width="336" height="28" rx="14" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.35"/>
-  <circle cx="82" cy="78" r="4" fill="#10b981"/>
-  <text x="95" y="82.5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#6ee7b7">MANDAPETA, INDIA · ADITYA UNIV</text>
+  <rect x="60" y="210" width="56" height="4" rx="2" fill="#10b981"/>
+  <rect x="122" y="210" width="18" height="4" rx="2" fill="#f59e0b"/>
+  <text x="154" y="217" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#94a3b8">github.com/SnvvSuchandraEtti · suchandra.pages.dev</text>
 
-  <!-- Name -->
-  <text x="64" y="156" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.6" fill="#f8fafc">Suchandra Etti</text>
-
-  <!-- Role line -->
-  <text x="64" y="196" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" font-size="22" font-weight="500" fill="#cbd5e1">Full-Stack Web &amp; Flutter Engineer · Practical Product Builder</text>
-
-  <!-- Accent bar + tagline -->
-  <rect x="64" y="224" width="54" height="4" rx="2" fill="#10b981"/>
-  <rect x="124" y="224" width="18" height="4" rx="2" fill="#f59e0b"/>
-  <text x="156" y="231" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">github.com/SnvvSuchandraEtti · suchandra.pages.dev</text>
+  
+        <g transform="translate(888, 36)">
+          <rect x="0" y="0" width="256" height="228" rx="18" fill="#0b151a" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.4"/>
+          <circle cx="24" cy="24" r="4.5" fill="#f59e0b"/>
+          <circle cx="40" cy="24" r="4.5" fill="#10b981"/>
+          <circle cx="56" cy="24" r="4.5" fill="#475569"/>
+          <line x1="0" y1="44" x2="256" y2="44" stroke="#1e2f38" stroke-width="1"/>
+          <text x="22" y="74" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#6ee7b7">engineer</text>
+          <text x="22" y="95" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5" fill="#f1f5f9">Full-Stack Web + Flutter</text>
+          <text x="22" y="128" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#fcd34d">core_stack</text>
+          <text x="22" y="149" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#cbd5e1">Next.js · React · TS · Dart</text>
+          <text x="22" y="169" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#cbd5e1">Node · Express · Supabase</text>
+          <rect x="22" y="187" width="110" height="22" rx="11" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45"/>
+          <circle cx="36" cy="198" r="3.5" fill="#10b981"/>
+          <text x="46" y="202" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10.5" fill="#a7f3d0">OPEN TO BUILD</text>
+        </g>
 </svg>
